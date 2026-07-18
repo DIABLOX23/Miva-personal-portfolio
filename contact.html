@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Chukwuebuka Amadi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">AMADI<span>.</span></div>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="planner.html">Planner</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="contact-section">
+            <div class="section-header">
+                <h1 class="orange-text">Let's Connect</h1>
+                <p>Have a project in mind or just want to say hi? I'm all ears.</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <form id="contactForm" onsubmit="return validateForm(event)" class="modern-form">
+                    <div class="form-row">
+                        <div class="field">
+                            <label>Full Name</label>
+                            <input type="text" id="name" placeholder="Chukwuebuka Amadi">
+                        </div>
+                        <div class="field">
+                            <label>Email Address</label>
+                            <input type="email" id="email" placeholder="hello@example.com">
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label>Phone Number</label>
+                        <input type="text" id="phone" placeholder="+234 000 000 0000">
+                    </div>
+
+                    <div class="field">
+                        <label>Your Message</label>
+                        <textarea id="message" rows="6" placeholder="Tell me about your inquiry..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Submit Inquiry</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="validation.js"></script>
+</body>
+
+</html>
